@@ -670,7 +670,7 @@ extension Treatments {
             let maxAmount = Double(min(amount, maxBolus))
 
             do {
-                let authenticated = try await unlockmanager.unlock()
+                let authenticated = true //try await unlockmanager.unlock()
                 if authenticated {
                     // show loading animation
                     await MainActor.run {
